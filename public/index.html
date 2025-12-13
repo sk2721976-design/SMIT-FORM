@@ -1,0 +1,92 @@
+<html>
+<head>
+    <title>SMIT FORM</title>
+</head>
+<style>
+    table
+    {
+        background-color: rgba(220, 217, 217, 0.731);
+    }
+</style>
+<body>
+    <center><img src="SAYLANI LOGO.png" alt="Saylani Logo" height="135px" width="35%"></center>
+    <h1 align="center" style="letter-spacing: 1;font-size:35px;">Saylani Online Academy</h1>
+  <center>
+    <form action="succes.html" method="post">
+    <table border="0px solid black" align="center" width="43%" cellpadding="8">
+        <tr>
+            <th colspan="2"><h2 style="letter-spacing: 0.5;">Student Registration Form</h2></th>
+        </tr>
+        <tr>
+            <td>&nbsp;<label for="">Name</label></td>
+            <td><input type="text" size="40px" placeholder="Name" Name="Username" value="" required min="4" max="10"></td>
+        </tr>
+        <tr>
+            <td>&nbsp;<label for="">Father Name</label></td>
+            <td><input type="text" size="40px" placeholder="Father Name" required min="4" max="10"></td>
+        </tr>
+        <tr>
+            <td>&nbsp;<label for="">Password</label></td>
+            <td><input type="password" size="40px" placeholder="Password" required min="5" max="10"></td>
+        </tr>
+        <tr>
+            <td>&nbsp;<label for="">Address</label></td>
+            <td><textarea name="" id="" rows="4" cols="38" placeholder="Address" required></textarea></td>
+        </tr>
+        <tr>
+            <td>&nbsp;<label for="">Gender:</label></td>
+            <td><input type="Radio"  id="male" Name="Gender" value="Male" required> <label for="male">Male</label> <input type="radio" id="female" Name="Gender" value="Female" required> <label for="female">Female</label></td>
+        </tr>
+        <tr>
+            <td>&nbsp;<label for="">Language:</label></td>
+            <td><input type="checkbox"  id="urdu" Name="Language" value="urdu"> <label for="urdu">Urdu</label> &nbsp;<input type="checkbox"  id="english" Name="Language" value="english"> <label for="english">English</label>&nbsp; <input type="checkbox"  id="arabic" Name="Language" value="arabic"> <label for="arabic">Arabic</label> &nbsp;<input type="checkbox"  id="chinese" Name="Language" value="chinese"> <label for="chinese">Chinese</label></td>
+        </tr>
+        <tr>
+            <td>&nbsp;<label for="">DOB:</label></td>
+            <td><input type="date" required></td>
+        </tr>
+        <tr>
+            <td>&nbsp;<label for="">Email Id:</label></td>
+            <td><input type="email" placeholder="Email" size="30px" required></td>
+        </tr>
+        <tr>
+            <td>&nbsp;<label for="">Mobile Number:</label></td>
+            <td><input type="number" required placeholder="Mobile Number"></td>
+        </tr>
+        <tr>
+            <td>&nbsp;<label for="">City:</label></td>
+            <td><select name="" id="">
+                <option value="" disabled selected >Select Your City</option>
+                <option Name="city" value="Karachi">Karachi</option>
+                <option Name="city" value="Hyderabad">Hyderabad</option>
+                <option Name="city" value="Islamabad">Islamabad</option>
+                <option Name="city" value="Lahore">Lahore</option>
+            </select></td>
+        </tr>
+            <tr>
+                <td>&nbsp;<label for="">Hobbies:</label></td>
+                <td>
+          <select name="" id="" multiple style="overflow-y:scroll;">
+            <option value="Web And Mobile">Tennis</option>
+            <option value="AI">Cricket</option>
+            <option value="UI/UX">Football</option>
+            <option value="Web And Mobile">Hockey</option>
+            <option value="AI">Badmintion</option>
+            <option value="UI/UX">Squash</option>
+          </select>
+                    
+                </td>
+            </tr>
+        <tr>
+            <td>&nbsp;<label for="">Picture Upload</label></td>
+            <td><input type="file" accept=".png,.jpg"><button> Upload </button></td>
+        </tr>
+        <tr>
+            <th colspan="2"><button>Submit Form</button></th>
+        </tr>
+        
+    </table>
+    </form>
+</center>
+</body>
+</html>
